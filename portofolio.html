@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<!-- Menentukan dokumen HTML5 -->
+<html lang="id">
+<head>
+    <!-- Encoding karakter -->
+    <meta charset="UTF-8">
+
+    <!-- Agar tampilan responsif di HP & laptop -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul halaman -->
+    <title>Document</title>
+
+    <!-- Menghubungkan file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Section khusus halaman portofolio -->
+    <section id="portfolio">
+        <!-- Judul halaman -->
+        <h2>Portofolio</h2>
+
+        <!-- Grid untuk menyusun card portofolio -->
+        <div class="skills-grid">
+
+            <!-- Card proyek website -->
+            <div class="card fade-up delay-1">
+                <h3>Website Personal</h3>
+                <p>Website statis interaktif menggunakan HTML, CSS, dan JavaScript.</p>
+
+                <!-- Gambar preview website -->
+                <img src="web.png" alt="web saya"
+                     style="width:180px;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.15)">
+            </div>
+
+            <!-- Card konten Pinterest -->
+            <div class="card fade-up delay-2">
+                <h3>Konten Pinterest</h3>
+                <p>Konten visual yang menarik dan mendapatkan banyak interaksi.</p>
+
+                <!-- Contoh poster -->
+                <img src="Poster gue nihh.jpg" alt="poster1"
+                     style="width:180px;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.15)">
+                <img src="poster2.png" alt="poster2"
+                     style="width:180px;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.15)">
+            </div>
+
+            <!-- Card laporan & riset -->
+            <div class="card fade-up delay-3">
+                <h3>Laporan & Mini Riset</h3>
+                <p>Penyusunan laporan statistik dan penelitian berbasis literatur.</p>
+
+                <!-- Contoh dokumen riset -->
+                <img src="miniriset.png" alt="riset saya"
+                     style="width:180px;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.15)">
+                <img src="statistik.png" alt="riset2"
+                     style="width:180px;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.15)">
+            </div>
+
+        </div>
+
+        <!-- Tombol kembali ke halaman sebelumnya -->
+        <button class="primary back-btn" onclick="goBack()">⬅ Kembali</button>
+    </section>
+
+    <!-- Footer website -->
+    <footer>
+        <p>© 2026 Yusna Yulita | Website Personal Interaktif</p>
+    </footer>
+
+    <!-- Menghubungkan file JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

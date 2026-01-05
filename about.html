@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <!-- Menentukan karakter encoding agar teks (emoji, huruf Indonesia) tampil normal -->
+    <meta charset="UTF-8">
+
+    <!-- Supaya tampilan responsif di HP dan desktop -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul halaman (muncul di tab browser) -->
+    <title>Document</title>
+
+    <!-- Menghubungkan file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SECTION ABOUT: wadah utama konten Tentang Saya -->
+    <section id="about">
+
+        <!-- Judul utama halaman -->
+        <h2>Tentang Saya</h2>
+
+        <!-- CARD pertama: deskripsi diri
+             fade-up + delay-1 → animasi muncul dari bawah dengan delay -->
+        <div class="card fade-up delay-1">
+
+            <!-- Subjudul -->
+            <h3>✨ Sekilas Tentang Saya</h3>
+
+            <!-- Paragraf penjelasan tentang minat dan latar belakang -->
+            <p>
+                Saya adalah mahasiswa yang memiliki ketertarikan pada dunia teknologi, desain, dan analisis data. 
+                Minat ini tumbuh dari kebiasaan saya belajar secara mandiri, mencoba hal-hal baru, serta 
+                mengeksplorasi berbagai tools digital sebagai sarana untuk terus berkembang.
+            </p>
+
+            <!-- Paragraf lanjutan: nilai dan cara belajar -->
+            <p>
+                Di sela aktivitas perkuliahan, saya senang menghabiskan waktu dengan kegiatan yang berkaitan 
+                dengan kreativitas dan logika. Bagi saya, belajar tidak hanya tentang teori, tetapi juga 
+                tentang menikmati proses dan konsistensi.
+            </p>
+
+            <!-- Subjudul kegiatan favorit -->
+            <h3>💖 Kegiatan Favorit</h3>
+
+            <!-- Paragraf berisi cerita kegiatan favorit -->
+            <p>
+                Beberapa kegiatan yang paling saya nikmati antara lain mencoba hal-hal baru yang sesuai dengan 
+                minat saya, mempelajari dasar pemrograman dan statistik, serta membuat berbagai desain sebagai 
+                sarana menuangkan ide dan pikiran. Untuk mengisi waktu luang, saya juga senang bermain Sudoku 
+                sebagai latihan logika dan fokus, serta sesekali mengerjakan soal matematika ketika sedang mood 😄.
+            </p>
+        </div>
+
+        <!-- CARD kedua: dokumentasi aktivitas
+             text-align:center → konten rata tengah
+             fade-up + delay-2 → animasi muncul setelah card pertama -->
+        <div class="card fade-up delay-2" style="text-align:center">
+
+            <!-- Judul section aktivitas -->
+            <h3>📷 Sekilas Aktivitas Saya</h3>
+
+            <!-- ===== Aktivitas Bela Negara ===== -->
+            <h4>Bela Negara</h4>
+
+            <!-- Gambar kegiatan Bela Negara
+                 border-radius → sudut membulat
+                 box-shadow → bayangan agar terlihat estetik -->
+            <img src="belneg.jpg" alt="Bela Negara" 
+                 style="width:180px;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.15)">
+
+            <!-- Deskripsi singkat kegiatan -->
+            <p style="margin-top:10px;font-size:14px;">
+                <b>Bela Negara</b> merupakan kegiatan latihan bersama tentara yang berlangsung selama tiga hari 
+                dan dilaksanakan di markas tentara, serta dibimbing langsung oleh para tentara.
+            </p>
+
+            <!-- ===== Aktivitas Munaqosyah ===== -->
+            <h4>Munaqosyah</h4>
+
+            <img src="munaqosyah.jpg" alt="Munaqosyah" 
+                 style="width:180px;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.15)">
+
+            <p style="margin-top:10px;font-size:14px;">
+                <b>Munaqosyah</b> merupakan kegiatan pengujian hafalan yang harus diikuti sebelum dinyatakan lulus 
+                dari SMA. Pada kegiatan ini, saya menyetorkan hafalan sebanyak tiga juz, yaitu Juz 30, Juz 29, dan Juz 1.
+            </p>
+
+            <!-- ===== Aktivitas Athirah Mengabdi ===== -->
+            <h4>Athirah Mengabdi</h4>
+
+            <img src="athirah mengabdi.jpg" alt="Athirah Mengabdi" 
+                 style="width:180px;border-radius:20px;box-shadow:0 8px 20px rgba(0,0,0,.15)">
+
+            <p style="margin-top:10px;font-size:14px;">
+                <b>Athirah Mengabdi</b> merupakan kegiatan pengabdian kepada masyarakat yang serupa dengan KKN, 
+                namun dilaksanakan selama lima hari di kampung terpencil yang jauh dari pusat kota. Dalam kegiatan 
+                ini, saya mengajar mengaji, mengajar di sekolah, serta menyelenggarakan berbagai kegiatan bersama 
+                masyarakat setempat.
+            </p>
+        </div>
+
+        <!-- Tombol kembali ke halaman sebelumnya -->
+        <button class="primary back-btn" onclick="goBack()">⬅ Kembali</button>
+
+    </section>
+
+    <!-- Footer: bagian bawah halaman -->
+    <footer>
+        <p>© 2026 Yusna Yulita | Website Personal Interaktif</p>
+    </footer>
+
+    <!-- Menghubungkan file JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

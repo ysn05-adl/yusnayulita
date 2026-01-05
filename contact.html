@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- Menentukan tipe dokumen HTML5 -->
+<html lang="en">
+<head>
+    <!-- Encoding karakter agar teks & emoji tampil normal -->
+    <meta charset="UTF-8">
+
+    <!-- Membuat tampilan responsif di berbagai ukuran layar -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul halaman (muncul di tab browser) -->
+    <title>Document</title>
+
+    <!-- Menghubungkan file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Section khusus halaman kontak -->
+    <section id="contact">
+
+        <!-- Judul utama halaman -->
+        <h2>Kontak</h2>
+
+        <!-- Card sebagai wadah konten + animasi fade-up -->
+        <div class="card fade-up delay-1">
+
+            <!-- Paragraf pembuka -->
+            <p>
+                Ingin berdiskusi, berbagi ide, atau sekadar menyapa? Jangan ragu untuk menghubungi 
+                saya melalui beberapa platform berikut 😊
+            </p>
+
+            <!-- Daftar media kontak -->
+            <ul>
+
+                <!-- Item Email -->
+                <li>
+                    📩 <strong>Email</strong> —
+                    <!-- Link email: membuka aplikasi email -->
+                    <a href="mailto:yusnayulita250@gmail.com">yusnayulita@gmail.com</a>
+                </li>
+
+                <!-- Item WhatsApp -->
+                <li>
+                    💬 <strong>WhatsApp</strong> —
+                    <!-- Link WhatsApp: langsung membuka chat -->
+                    <a href="https://wa.me/6285242897588" target="_blank">Chat via WhatsApp</a>
+                </li>
+
+                <!-- Item Instagram -->
+                <li>
+                    📱 <strong>Instagram</strong> —
+                    <!-- Link ke profil Instagram -->
+                    <a href="https://instagram.com/ysnayulita__" target="_blank">@ysnayulita__</a>
+                </li>
+
+                <!-- Item Pinterest -->
+                <li>
+                    📌 <strong>Pinterest</strong> —
+                    <!-- Link ke profil Pinterest -->
+                    <a href="https://pinterest.com/Yayat_017" target="_blank">Yusna Yulita</a>
+                </li>
+
+                <!-- Item LinkedIn -->
+                <li>
+                    💼 <strong>LinkedIn</strong> —
+                    <!-- Link ke profil LinkedIn -->
+                    <a href="https://linkedin.com/in/yusnayulita" target="_blank">Yusna Yulita</a>
+                </li>
+
+            </ul>
+
+            <!-- Tombol kembali ke halaman sebelumnya -->
+            <button class="primary back-btn" onclick="goBack()">⬅ Kembali</button>
+        </div>
+    </section>
+
+    <!-- Footer halaman -->
+    <footer>
+        <p>© 2026 Yusna Yulita | Website Personal Interaktif</p>
+    </footer>
+
+    <!-- Menghubungkan file JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
