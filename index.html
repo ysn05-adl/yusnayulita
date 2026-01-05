@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- Menentukan tipe dokumen HTML5 -->
+<html lang="id">
+<head>
+    <!-- Encoding karakter agar teks & emoji tampil normal -->
+    <meta charset="UTF-8">
+
+    <!-- Membuat tampilan responsif di berbagai ukuran layar -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Judul halaman (muncul di tab browser) -->
+    <title>Website Personal | Yusna Yulita</title>
+
+    <!-- Menghubungkan file CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header: menampilkan identitas dan sambutan awal -->
+    <header>
+        <!-- Nama pemilik website -->
+        <h1>Yusna Yulita</h1>
+
+        <!-- Teks berjalan (typing effect) dari JavaScript -->
+        <p id="typing-text"></p>
+
+        <!-- Tombol sambutan -->
+        <button class="primary" onclick="showWelcome()">Klik Sambutan 👋</button>
+    </header>
+
+    <!-- Navigasi antar halaman -->
+    <nav>
+        <a href="about.html">Tentang Saya</a>
+        <a href="skills.html">Keahlian</a>
+        <a href="portofolio.html">Portofolio</a>
+        <a href="contact.html">Kontak</a>
+
+        <!-- Tombol untuk mengganti tema gelap/terang -->
+        <button class="theme-btn" onclick="toggleTheme()">🌙 Mode Gelap</button>
+    </nav>
+
+    <!-- Section utama halaman home -->
+    <section id="home">
+
+        <!-- Card pembuka + animasi fade-up -->
+        <div class="card fade-up">
+            <h2>Selamat Datang ✨</h2>
+            <p>
+                Terima kasih sudah berkunjung ke website personal saya. Website ini saya buat sebagai ruang 
+                untuk mengenal saya lebih dekat, melihat perjalanan belajar, serta karya yang sedang dan 
+                telah saya kembangkan.
+            </p>
+        </div>
+
+        <!-- Card lanjutan dengan delay animasi -->
+        <div class="card fade-up delay-1">
+            <p>
+                Bagi saya, belajar adalah proses yang terus berjalan. Melalui website ini, saya ingin berbagi 
+                cerita, pengalaman, dan hal-hal yang membentuk ketertarikan saya hingga hari ini.
+            </p>
+        </div>
+
+        <!-- Card kutipan (teks rata tengah & miring) -->
+        <div class="card fade-up delay-2" style="text-align:center;font-style:italic">
+            “Pelan-pelan belajar, pelan-pelan bertumbuh, dan menikmati setiap prosesnya 🌱”
+        </div>
+
+        <!-- Card penutup ajakan -->
+        <div class="card fade-up delay-3" style="text-align:center">
+            <p>Silakan jelajahi setiap halaman untuk mengenal saya lebih jauh 🤍</p>
+        </div>
+    </section>
+
+    <!-- Footer: informasi hak cipta -->
+    <footer>
+        <p>© 2026 Yusna Yulita | Website Personal Interaktif</p>
+    </footer>
+
+    <!-- Menghubungkan file JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
